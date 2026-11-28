@@ -1,0 +1,15 @@
+{
+  "usuarioValido": {
+    "nome": "Administrador do Sistema",
+    "email": "admin@alocanote.com",
+    "senha": "admin123"
+  },
+  "usuarioInvalido": {
+    "email": "admin@alocanote.com",
+    "senha": "SenhaErrada@999"
+  },
+  "usuarioNaoCadastrado": {
+    "email": "usuario_inexistente_99999@alocanote.com",
+    "senha": "Password@123"
+  }
+}

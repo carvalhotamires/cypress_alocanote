@@ -1,0 +1,21 @@
+{
+  "name": "projeto-final-qa-alocanote",
+  "version": "1.0.0",
+  "description": "Testes E2E com Cypress para o sistema Alocanote",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "qa",
+    "testing",
+    "alocanote"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
